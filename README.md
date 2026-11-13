@@ -1,2 +1,2 @@
 # Bioreactor-Monitoring
-Sophmore Year science fair project-- Bioreactor monitoring software using ESP328662
+Sophomore-year science fair project-- Bioreactor monitoring software using ESP328662

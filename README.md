@@ -1,6 +1,25 @@
-# Bioreactor Monitoring
+<h1 align="center">Bioreactor Monitoring</h1>
 
-A model bioreactor landfill for our sophomore-year college science fair project, plus the electronics and software that run it.
+<p align="center">
+A model bioreactor landfill for our sophomore-year science fair project, plus the electronics and software that run it.
+</p>
+
+<p align="center">
+<a href="docs/wiring.jpg"><img src="docs/wiring.jpg" alt="Full wiring of the bioreactor: ESP8266 and sensors on two breadboards, two relays, the air pump, the vent valve and the 12 V supply" width="100%"></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/kliddle29/Bioreactor-Monitoring/releases/download/v1.0.0/bioreactor.zip"><b>Download v1.0.0</b></a>
+&nbsp;·&nbsp; <a href="#the-experiment">Experiment</a>
+&nbsp;·&nbsp; <a href="#hardware">Hardware</a>
+&nbsp;·&nbsp; <a href="#wiring">Wiring</a>
+&nbsp;·&nbsp; <a href="#how-a-cycle-runs">Cycle</a>
+&nbsp;·&nbsp; <a href="#the-desktop-app">App</a>
+&nbsp;·&nbsp; <a href="#setup">Setup</a>
+&nbsp;·&nbsp; <a href="#troubleshooting">Troubleshooting</a>
+</p>
+
+<br>
 
 An ESP8266 cycles a one-gallon jar of food waste between fresh air and a sealed hour. A desktop app reads the sensors over USB and records how much gas the waste gives off each time the jar is sealed. We use it to test which mix of bacteria breaks garbage down fastest.
 
@@ -16,9 +35,9 @@ The electronics cover the part we can't do by hand. They track how much CO₂ th
 
 <br>
 
-## What's in the repo
+## Download
 
-The code is in `bioreactor.zip`. Unzip it and you get this:
+Grab `bioreactor.zip` from the [v1.0.0 release](https://github.com/kliddle29/Bioreactor-Monitoring/releases/tag/v1.0.0). Unzip it and you get this:
 
 ```
 bioreactor/
@@ -63,7 +82,7 @@ bioreactor/
 | D7 | Relay 2 IN, vent valve | 5 V (VIN) |
 | A0 | MQ-135 AO through the 10k + 10k divider | 5 V (VIN) |
 
-D0, D8, RX and TX are free. All grounds connect.
+D0, D8, RX and TX are free. All grounds connect. The drawing at the top of this page shows every jumper.
 
 ### Three power sources
 

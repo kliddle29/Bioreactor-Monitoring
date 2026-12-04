@@ -268,4 +268,4 @@ The same commands work over Wi-Fi (HTTP on port 80) and over USB.
 
 ## Team
 
-Kenzo and Ayaan, sophomore-year college science fair, 2026-27.
+Kenzo and Ayaan, sophomore-year science fair, 2026-27.
